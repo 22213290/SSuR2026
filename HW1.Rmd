@@ -729,6 +729,6 @@ x_clean
 ```{r}
 set.seed(123)
 x <- rnorm(100)
-mean(x)
+mean(x)  
 
 
